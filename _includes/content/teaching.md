@@ -1,5 +1,15 @@
 My teaching focuses on practical AI methods for healthcare, with emphasis on responsible model use, clear evaluation, and interdisciplinary collaboration.
 
+## Practical materials
+
+### Map malaria incidence with AI
+
+Use an AI programming assistant to explore and visualise malaria incidence across 2000–2025 using data from the Malaria Atlas Project.
+
+[Download the instructions and complete dataset (ZIP, 693 MiB)](https://github.com/RuurdKuiper/homepage/releases/download/malaria-ai-practical-2026/malaria-ai-practical.zip)
+
+The download contains the step-by-step practical, all 26 annual maps, and the source attribution and licence. Extract the ZIP and open `practical/README.md` to get started. Allow about 1.5 GB of free disk space. Please download the materials before the session; they are available temporarily for the course.
+
 ## Courses
 
 - Co-teacher, Machine Learning: Applications in Medicine, 2026 — taught one day of the five-day course.

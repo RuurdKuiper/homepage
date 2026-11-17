@@ -50,6 +50,28 @@ Optional (enable LiveReload):
 USE_LIVERELOAD=1 LIVERELOAD_PORT=35740 ./run-local.sh
 ```
 
+## Malaria AI practical downloads
+
+Course materials live in `files/teaching/malaria-ai/`. The instructions and source
+attribution are tracked; GeoTIFFs and generated release packages are ignored by
+Git. The entire materials folder is excluded from the Jekyll build.
+
+To rebuild the student download with all 26 local GeoTIFFs present:
+
+```bash
+python3 scripts/package-malaria-practical.py
+```
+
+The verified ZIP and SHA-256 checksum are written to
+`files/teaching/malaria-ai/releases/`. The ZIP extracts to `practical/` so that the
+relative paths in the student prompts work. Upload both files as assets of the
+`malaria-ai-practical-2026` GitHub Release. Students should download the named
+`malaria-ai-practical.zip` asset; GitHub's automatic source archives omit the data.
+
+After the course, remove the download section from `_includes/content/teaching.md`
+and delete the release assets (or the release). No Git history rewrite is needed.
+Deleting a release asset does not delete your local data.
+
 ## Visitor analytics
 
 GoatCounter collects statistics at <https://ruurdkuiper.goatcounter.com>.

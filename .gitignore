@@ -20,3 +20,7 @@ vendor/
 .env
 .env.*
 !.env.example
+
+# Course data and release packages are hosted as GitHub Release assets.
+/files/teaching/malaria-ai/data/*.tif
+/files/teaching/malaria-ai/releases/

@@ -68,6 +68,8 @@ exclude:
   - README
   - README.md
   - images/projects/academic/PROMPTS.md
+  - files/teaching/malaria-ai
+  - scripts
   - tmp
   - vendor
 
