@@ -6,9 +6,11 @@ My teaching focuses on practical AI methods for healthcare, with emphasis on res
 
 Use an AI programming assistant to explore and visualise malaria incidence across 2000–2025 using data from the Malaria Atlas Project.
 
-[Download the instructions and complete dataset (ZIP, 693 MiB)](https://github.com/RuurdKuiper/homepage/releases/download/malaria-ai-practical-2026/malaria-ai-practical.zip)
+[Download the smaller practical (ZIP, 23.6 MiB)](https://github.com/RuurdKuiper/homepage/releases/download/malaria-ai-practical-2026/malaria-ai-practical-small.zip) — about 30 times smaller, with all 26 years at roughly 15 km resolution. Includes the incidence band and adapted instructions.
 
-The download contains the step-by-step practical, all 26 annual maps, and the source attribution and licence. Extract the ZIP and open `practical/README.md` to get started. Allow about 1.5 GB of free disk space. Please download the materials before the session; they are available temporarily for the course.
+[Download the instructions and complete dataset (ZIP, 693 MiB)](https://github.com/RuurdKuiper/homepage/releases/download/malaria-ai-practical-2026/malaria-ai-practical.zip) — original resolution and all bands.
+
+Both downloads contain the step-by-step practical, all 26 annual maps, and the source attribution and licence. Extract your chosen ZIP and open `practical/README.md` to get started. Allow about 150 MB of free disk space for the smaller version, or 1.5 GB for the complete dataset. Please download the materials before the session; they are available temporarily for the course.
 
 ## Courses
 

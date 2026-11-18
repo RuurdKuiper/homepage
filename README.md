@@ -62,11 +62,24 @@ To rebuild the student download with all 26 local GeoTIFFs present:
 python3 scripts/package-malaria-practical.py
 ```
 
+For the smaller download, install the GDAL command-line tools and run:
+
+```bash
+python3 scripts/package-malaria-practical.py --small
+```
+
+This retains all 26 years, averages valid band-1 pixels in 3 × 3 blocks, and
+preserves geographic bounds, CRS and no-data. It omits the mask and confidence
+interval bands and writes adapted student instructions inside
+`malaria-ai-practical-small.zip`. These teaching averages are not weighted by
+population. The original GeoTIFFs remain unchanged.
+
 The verified ZIP and SHA-256 checksum are written to
 `files/teaching/malaria-ai/releases/`. The ZIP extracts to `practical/` so that the
 relative paths in the student prompts work. Upload both files as assets of the
 `malaria-ai-practical-2026` GitHub Release. Students should download the named
-`malaria-ai-practical.zip` asset; GitHub's automatic source archives omit the data.
+`malaria-ai-practical.zip` or `malaria-ai-practical-small.zip` asset; GitHub's
+automatic source archives omit the data. Each ZIP has its own `.sha256` file.
 
 After the course, remove the download section from `_includes/content/teaching.md`
 and delete the release assets (or the release). No Git history rewrite is needed.
