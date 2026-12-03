@@ -28,7 +28,11 @@ I am an Assistant Professor in AI and NLP for Healthcare at UMC Utrecht. My work
 ## News
 
 <div class="news-list">
-<article class="news-card" markdown="1">
+<article class="news-card news-card--with-image">
+<a class="news-card__media" href="{{ '/images/news/unam-conference.png' | relative_url }}" aria-haspopup="dialog">
+  <img src="{{ '/images/news/unam-conference.png' | relative_url }}" alt="Participants at the inaugural IBS Namibia Region Conference at UNAM" width="96" height="96" loading="lazy">
+</a>
+<div class="news-card__body" markdown="1">
 
 <h3>LLMs for biostatistics at UNAM</h3>
 <p class="news-date"><time datetime="2026-11-18">18</time>–<time datetime="2026-11-19">19 November 2026</time></p>
@@ -37,8 +41,13 @@ I led an invited workshop on LLMs for biostatistics with Vusumuzi Mabasa at UNAM
 
 [Conference recap](https://www.linkedin.com/posts/unam-researchimpact-researchexcellence-ugcPost-7533571752543612929-DNa0/) · [Workshop details](https://za.linkedin.com/in/ssacab-programme-989125283)
 
+</div>
 </article>
-<article class="news-card" markdown="1">
+<article class="news-card news-card--with-image">
+<a class="news-card__media" href="{{ '/images/news/clinical-trials.png' | relative_url }}" aria-haspopup="dialog">
+  <img src="{{ '/images/news/clinical-trials.png' | relative_url }}" alt="Graphical abstract of the study on pregnancy and breastfeeding exclusions" width="96" height="96" loading="lazy">
+</a>
+<div class="news-card__body" markdown="1">
 
 <h3>Pregnancy and breastfeeding exclusions in clinical trials</h3>
 <p class="news-date"><time datetime="2026-11-09">9 November 2026</time></p>
@@ -47,8 +56,13 @@ Our new paper with Jera Gurakuqi and colleagues in the **British Journal of Clin
 
 [Read the paper](https://doi.org/10.1002/bcp.70897) · [LinkedIn post](https://lnkd.in/p/eMhaMw6e)
 
+</div>
 </article>
-<article class="news-card" markdown="1">
+<article class="news-card news-card--with-image">
+<a class="news-card__media" href="{{ '/images/news/byod.gif' | relative_url }}" aria-haspopup="dialog">
+  <img src="{{ '/images/news/byod.gif' | relative_url }}" alt="BYOD diffusion language model demonstration" width="96" height="96" loading="lazy">
+</a>
+<div class="news-card__body" markdown="1">
 
 <h3>BYOD: Build Your Own DLM — on arXiv</h3>
 <p class="news-date"><time datetime="2026-10-30">30 October 2026</time></p>
@@ -58,14 +72,20 @@ Our new preprint with Robert A. Bagheri turns autoregressive models into efficie
 {% assign byod = site.data.projects | where: 'id', 'byod' | first %}
 {% for link in byod.links %}[{{ link.label }}]({{ link.url }}){% unless forloop.last %} · {% endunless %}{% endfor %}
 
+</div>
 </article>
-<article class="news-card" markdown="1">
+<article class="news-card news-card--with-image">
+<a class="news-card__media" href="{{ '/images/news/aap.png' | relative_url }}" aria-haspopup="dialog">
+  <img src="{{ '/images/news/aap.png' | relative_url }}" alt="AAP 2026 workshop website with a view of Utrecht" width="96" height="96" loading="lazy">
+</a>
+<div class="news-card__body" markdown="1">
 
 <h3>AAP workshop</h3>
 <p class="news-date"><time datetime="2026-10-18">18 October 2026</time></p>
 
 Robert Bagheri and I hosted **Alternative Architectures and Paradigms** at INLG 2026 in Utrecht, exploring new directions for language generation. [View the program](https://aap-inlg.github.io/program/).
 
+</div>
 </article>
 </div>
 

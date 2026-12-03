@@ -36,8 +36,8 @@
 
 .page--demo-sidebar {
   @include breakpoint($x-large) {
-    // Reduce the normal content column by 25% and reserve that space for the demo.
-    padding-right: 32.41525424%;
+    // Reserve space for the demo column, narrowed by 15%.
+    padding-right: 27.55296610%;
   }
 }
 
@@ -134,7 +134,7 @@
       position: fixed;
       top: calc(#{$masthead-height} + 2rem);
       right: 1rem;
-      width: unquote("min(28rem, calc((100vw - #{$x-large}) / 2 + ((#{$x-large} - 2rem) * 0.3241525424 - 1rem)))");
+      width: unquote("min(23.8rem, calc(((100vw - #{$x-large}) / 2 + ((#{$x-large} - 2rem) * 0.3241525424 - 1rem)) * 0.85))");
       max-height: calc(100vh - #{$masthead-height} - 2rem);
       overflow-y: auto;
       z-index: 5;
@@ -184,8 +184,41 @@
       font-size: 0.8rem;
     }
 
-    > :last-child {
-      margin-bottom: 0;
+    &__body {
+      min-width: 0;
+
+      > :last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    &--with-image {
+      display: grid;
+      grid-template-columns: 64px minmax(0, 1fr);
+      gap: 0.75rem;
+
+      @include breakpoint($small) {
+        grid-template-columns: 96px minmax(0, 1fr);
+      }
+    }
+
+    &__media {
+      display: block;
+      align-self: start;
+      width: 100%;
+      max-width: 96px;
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+        object-fit: cover;
+        object-position: center;
+        margin: 0;
+        border: 1px solid var(--global-border-color);
+        border-radius: 8px;
+      }
     }
   }
 
