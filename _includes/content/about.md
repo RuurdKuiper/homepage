@@ -27,18 +27,47 @@ I am an Assistant Professor in AI and NLP for Healthcare at UMC Utrecht. My work
 
 ## News
 
-### BYOD: Build Your Own DLM — on arXiv, 30 October 2026
+<div class="news-list">
+<article class="news-card" markdown="1">
 
-My latest paper with Robert A. Bagheri, **BYOD: Build Your Own DLM - Efficient Autoregressive-to-Diffusion Language Model Conversion**, is now available as an arXiv preprint.
+<h3>LLMs for biostatistics at UNAM</h3>
+<p class="news-date"><time datetime="2026-11-18">18</time>–<time datetime="2026-11-19">19 November 2026</time></p>
+
+I led an invited workshop on LLMs for biostatistics with Vusumuzi Mabasa at UNAM, part of the first International Biometric Society Namibia Region Conference.
+
+[Conference recap](https://www.linkedin.com/posts/unam-researchimpact-researchexcellence-ugcPost-7533571752543612929-DNa0/) · [Workshop details](https://za.linkedin.com/in/ssacab-programme-989125283)
+
+</article>
+<article class="news-card" markdown="1">
+
+<h3>Pregnancy and breastfeeding exclusions in clinical trials</h3>
+<p class="news-date"><time datetime="2026-11-09">9 November 2026</time></p>
+
+Our new paper with Jera Gurakuqi and colleagues in the **British Journal of Clinical Pharmacology** finds that many pregnancy and breastfeeding exclusions in cardiovascular trials lack supporting drug safety evidence.
+
+[Read the paper](https://doi.org/10.1002/bcp.70897) · [LinkedIn post](https://lnkd.in/p/eMhaMw6e)
+
+</article>
+<article class="news-card" markdown="1">
+
+<h3>BYOD: Build Your Own DLM — on arXiv</h3>
+<p class="news-date"><time datetime="2026-10-30">30 October 2026</time></p>
+
+Our new preprint with Robert A. Bagheri turns autoregressive models into efficient diffusion language models.
 
 {% assign byod = site.data.projects | where: 'id', 'byod' | first %}
-{{ byod.summary }}
-
 {% for link in byod.links %}[{{ link.label }}]({{ link.url }}){% unless forloop.last %} · {% endunless %}{% endfor %}
 
-### AAP workshop — 18 October 2026
+</article>
+<article class="news-card" markdown="1">
 
-Together with [Robert Bagheri](https://robertab.nl/), I hosted the [**Alternative Architectures and Paradigms**](https://aap-inlg.github.io/) workshop at INLG 2026 on **18 October 2026**, at the **Spoorwegmuseum in Utrecht**. The program explored what comes next for language generation, with a keynote by Chen Shani and six accepted-paper presentations. [View the program](https://aap-inlg.github.io/program/).
+<h3>AAP workshop</h3>
+<p class="news-date"><time datetime="2026-10-18">18 October 2026</time></p>
+
+Robert Bagheri and I hosted **Alternative Architectures and Paradigms** at INLG 2026 in Utrecht, exploring new directions for language generation. [View the program](https://aap-inlg.github.io/program/).
+
+</article>
+</div>
 
 ## Research interests
 

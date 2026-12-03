@@ -33,6 +33,8 @@ I developed CT/MRI registration, deep learning bone segmentation, and automated 
 
 ## Peer review
 
+Guest Editor for *PLOS Digital Health*.
+
 Regular reviewer in clinical AI, medical image analysis, and biomedical engineering, including 
 - *PLOS Digital Health*
 - *Artificial Intelligence in Medicine*
