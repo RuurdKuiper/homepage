@@ -79,7 +79,7 @@ Selected talks, invited lectures, workshops, and course materials.
     </div>
     <div class="presentation-body">
       <div class="presentation-header">
-        <h3>LLMs for Biostatistics Research</h3>
+        <h3 id="llms-for-biostatistics-research">LLMs for Biostatistics Research</h3>
         <span class="presentation-badge presentation-badge--talk">Workshop</span>
       </div>
       <p class="presentation-summary">An SSACAB for IBS Namibia workshop on how large language models work, their applications in biostatistics research, live demonstrations with Python, and critical evaluation.</p>
@@ -87,7 +87,7 @@ Selected talks, invited lectures, workshops, and course materials.
         <a class="btn btn--small" href="/presentations/Presentation%20-%20LLMs%20for%20biostatistics%20research.pdf">Slides (PDF)</a>
         <a class="btn btn--small" href="https://github.com/RuurdKuiper/homepage/releases/download/malaria-ai-practical-2026/malaria-ai-practical-small.zip">Malaria practical (ZIP, 23.6 MiB)</a>
       </div>
-      <p class="presentation-summary">Use an AI programming assistant to explore and visualise malaria incidence from 2000–2025 with Malaria Atlas Project data. The practical includes instructions, all 26 annual maps at roughly 15 km resolution, and source attribution and licence. Extract the ZIP and open <code>practical/README.md</code> to get started; allow about 150 MB of free disk space.</p>
+      <p class="presentation-summary presentation-summary--practical">Use an AI programming assistant to explore and visualise malaria incidence from 2000–2025 with Malaria Atlas Project data. The practical includes instructions, all 26 annual maps at roughly 15 km resolution, and source attribution and licence. Extract the ZIP and open <code>practical/README.md</code> to get started; allow about 150 MB of free disk space.</p>
     </div>
   </article>
 

@@ -77,6 +77,10 @@
   margin: 0 0 0.9rem;
 }
 
+.presentation-body p.presentation-summary--practical {
+  font-size: calc(1em - 4pt);
+}
+
 .presentation-links {
   display: flex;
   flex-wrap: wrap;

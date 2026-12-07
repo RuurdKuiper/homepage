@@ -8,7 +8,11 @@ My teaching focuses on practical AI methods for healthcare, with emphasis on res
 - Missing Data practical sessions, 2024
 - Medische Beeldvormende Technieken, 2019-2021
 
-## International teaching
+## International courses and workshops
+
+**University of Namibia (UNAM), Namibia, 2026**
+
+- Designed and delivered a one-day course on **LLMs for Biostatistics Research** at UNAM for the first International Biometric Society (IBS) Namibia Region Conference. <a href="/presentations.html#llms-for-biostatistics-research" data-view="presentations">Course materials</a>.
 
 **SSACAB / University of the Witwatersrand, Johannesburg, South Africa 2025-2026**
 
