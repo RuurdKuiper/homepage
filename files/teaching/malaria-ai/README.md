@@ -1,23 +1,23 @@
-# Practical: map malaria incidence with AI
+# Practical: map malaria incidence with AI (small download)
 
 Use an AI programming assistant to construct a visual overview of the modelled incidence rate of *Plasmodium falciparum*, a parasite that causes malaria in humans. You direct the work, inspect each result, and ask the AI to make one small improvement at a time.
 
 ## Materials
 
-`data/` contains 26 global GeoTIFFs, one for each year from **2000 to 2025**, from the Malaria Atlas Project's **202608 (August 2026) release**. The release date and the year represented by each map are different: the final four digits of each filename identify the data year.
+`data/` contains 26 lower-resolution global GeoTIFFs, one for each year from **2000 to 2025**, from the Malaria Atlas Project's **202608 (August 2026) release**. The release date and the year represented by each map are different: the final four digits of each filename identify the data year.
 
 - Source: https://source.coop/malariaatlas/pf-incidence-rate/202608
-- Original resolution: approximately 5 × 5 km.
+- Teaching-copy resolution: 0.125° (approximately 15 × 15 km near the equator), reduced from the original 0.041667° grid (approximately 5 × 5 km).
 - Incidence: modelled newly diagnosed cases per **1,000 people per year**.
-- Band 1 contains the incidence estimates. Inspect the actual raster metadata before using other bands.
+- Only band 1 (incidence) is included. The source's sparsely populated mask and confidence-interval bands are omitted.
 - No-data is `-9999`; it must be masked, not displayed as zero.
 - The source README and license are included in `data/`. Retain their attribution and citation in your output.
 
-All downloaded GeoTIFFs passed the source checksum verification. Keep the source files unchanged; write code and derived outputs in your own working folder.
+These teaching copies were modified from the original data using GDAL: each output pixel averages the valid values in a 3 × 3 block of original band-1 pixels, excluding no-data. Blocks without valid data remain no-data. These are averages for visualisation, not population-weighted regional incidence estimates. All 26 years and the original geographic coverage are retained. The source README describes the original dataset; the changes above describe this package. Keep the source files unchanged; write code and derived outputs in your own working folder.
 
 ## Getting started
 
-Extract the downloaded ZIP. It contains a `practical/` folder with these instructions and the complete `data/` folder. Create a separate folder called `my-work/` next to `practical/`, then open `my-work/` in your editor. This keeps the relative data path in the prompts below correct. Allow about 1.5 GB of free space for the ZIP and extracted files.
+Extract the downloaded ZIP. It contains a `practical/` folder with these instructions and the complete `data/` folder. Create a separate folder called `my-work/` next to `practical/`, then open `my-work/` in your editor. This keeps the relative data path in the prompts below correct. Allow about 150 MB of free space for the ZIP and extracted files.
 
 ## Working with the AI
 
@@ -59,4 +59,4 @@ Check: try 2000, 2010 and 2025, and verify that the labels and displayed data ch
 
 ## Finished result
 
-A reproducible local visualization with year selection, a side-by-side comparison and difference map, comparable colours, clear units, masked no-data and source attribution, plus short run instructions. Save a screenshot and your observations in your working folder. Optional extensions, such as focusing on Namibia or showing uncertainty, can be separate later increments.
+A reproducible local visualization with year selection, a side-by-side comparison and difference map, comparable colours, clear units, masked no-data and source attribution, plus short run instructions. Save a screenshot and your observations in your working folder. Optional extensions, such as focusing on Namibia, can be separate later increments.

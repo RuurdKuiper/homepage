@@ -56,34 +56,25 @@ Course materials live in `files/teaching/malaria-ai/`. The instructions and sour
 attribution are tracked; GeoTIFFs and generated release packages are ignored by
 Git. The entire materials folder is excluded from the Jekyll build.
 
-To rebuild the student download with all 26 local GeoTIFFs present:
+Only the lower-resolution practical is retained. To rebuild the student download
+with all 26 lower-resolution, incidence-only GeoTIFFs in the local `data/` folder:
 
 ```bash
 python3 scripts/package-malaria-practical.py
 ```
 
-For the smaller download, install the GDAL command-line tools and run:
+The retained teaching copies average valid band-1 pixels in 3 × 3 blocks of the
+original data, preserving all 26 years, geographic bounds, CRS and no-data. The
+mask and confidence interval bands are omitted. These teaching averages are not
+weighted by population. High-resolution originals and the full-resolution archive
+have been removed.
 
-```bash
-python3 scripts/package-malaria-practical.py --small
-```
-
-This retains all 26 years, averages valid band-1 pixels in 3 × 3 blocks, and
-preserves geographic bounds, CRS and no-data. It omits the mask and confidence
-interval bands and writes adapted student instructions inside
-`malaria-ai-practical-small.zip`. These teaching averages are not weighted by
-population. The original GeoTIFFs remain unchanged.
-
-The verified ZIP and SHA-256 checksum are written to
-`files/teaching/malaria-ai/releases/`. The ZIP extracts to `practical/` so that the
-relative paths in the student prompts work. Upload both files as assets of the
-`malaria-ai-practical-2026` GitHub Release. Students should download the named
-`malaria-ai-practical.zip` or `malaria-ai-practical-small.zip` asset; GitHub's
-automatic source archives omit the data. Each ZIP has its own `.sha256` file.
-
-After the course, remove the download section from `_includes/content/teaching.md`
-and delete the release assets (or the release). No Git history rewrite is needed.
-Deleting a release asset does not delete your local data.
+The verified `malaria-ai-practical-small.zip` and its SHA-256 checksum are written
+to `files/teaching/malaria-ai/releases/`. The ZIP extracts to `practical/` so that
+the relative paths in the student prompts work. Upload both files as assets of the
+`malaria-ai-practical-2026` GitHub Release. GitHub's automatic source archives omit
+the data. The practical download appears beside **LLMs for Biostatistics Research**
+in `_includes/content/presentations.md`.
 
 ## Visitor analytics
 

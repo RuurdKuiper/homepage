@@ -75,6 +75,24 @@ Selected talks, invited lectures, workshops, and course materials.
 <div class="presentation-list">
   <article class="presentation-card">
     <div class="presentation-media">
+      <img src="/images/presentations/llms-biostatistics-research.png" alt="Thumbnail for the LLMs for biostatistics research presentation">
+    </div>
+    <div class="presentation-body">
+      <div class="presentation-header">
+        <h3>LLMs for Biostatistics Research</h3>
+        <span class="presentation-badge presentation-badge--talk">Workshop</span>
+      </div>
+      <p class="presentation-summary">An SSACAB for IBS Namibia workshop on how large language models work, their applications in biostatistics research, live demonstrations with Python, and critical evaluation.</p>
+      <div class="presentation-links">
+        <a class="btn btn--small" href="/presentations/Presentation%20-%20LLMs%20for%20biostatistics%20research.pdf">Slides (PDF)</a>
+        <a class="btn btn--small" href="https://github.com/RuurdKuiper/homepage/releases/download/malaria-ai-practical-2026/malaria-ai-practical-small.zip">Malaria practical (ZIP, 23.6 MiB)</a>
+      </div>
+      <p class="presentation-summary">Use an AI programming assistant to explore and visualise malaria incidence from 2000–2025 with Malaria Atlas Project data. The practical includes instructions, all 26 annual maps at roughly 15 km resolution, and source attribution and licence. Extract the ZIP and open <code>practical/README.md</code> to get started; allow about 150 MB of free disk space.</p>
+    </div>
+  </article>
+
+  <article class="presentation-card">
+    <div class="presentation-media">
       <img src="/images/presentations/introduction-to-large-language-models.png" alt="Thumbnail for the introduction to large language models presentation">
     </div>
     <div class="presentation-body">
@@ -111,7 +129,7 @@ Selected talks, invited lectures, workshops, and course materials.
     </div>
     <div class="presentation-body">
       <div class="presentation-header">
-        <h3>Diffusion Language Models</h3>
+        <h3>Lora-Adapted Diffusion</h3>
         <span class="presentation-badge presentation-badge--talk">Conference</span>
       </div>
       <p class="presentation-summary">A presentation on our own implementation of diffusion language models, LoRA-adapted diffusion, emphasizing efficient and flexible discrete diffusion built on top of pretrained LLMs.</p>
