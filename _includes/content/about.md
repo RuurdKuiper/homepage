@@ -28,6 +28,18 @@ I am an Assistant Professor in AI and NLP for Healthcare at UMC Utrecht. My work
 ## News
 
 <div class="news-list">
+<article class="news-card">
+<div class="news-card__body" markdown="1">
+
+<h3>LLMs in healthcare: realistic expectations and quality control</h3>
+<p class="news-date"><time datetime="2026-12-09">9 December 2026</time></p>
+
+Our new **Heliyon** paper, co-first authored with Richard Bartels, argues for realistic expectations and rigorous quality control for LLMs in healthcare. One of my first projects after joining the Julius Center, it spent over two years in an extended editorial and peer-review process. Some references and examples now show their age (GPT-4!), but the central message remains relevant.
+
+[Read the paper](https://www.sciencedirect.com/science/article/pii/S2405844026013526)
+
+</div>
+</article>
 <article class="news-card news-card--with-image">
 <a class="news-card__media" href="{{ '/images/news/unam-conference.png' | relative_url }}" aria-haspopup="dialog">
   <img src="{{ '/images/news/unam-conference.png' | relative_url }}" alt="Participants at the inaugural IBS Namibia Region Conference at UNAM" width="96" height="96" loading="lazy">

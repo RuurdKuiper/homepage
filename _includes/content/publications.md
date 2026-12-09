@@ -2,6 +2,13 @@ For citation metrics and additional records, see my [Google Scholar profile](htt
 
 ## Journal articles and conference papers
 
+### 2027
+
+- **Large language models in healthcare: on realistic expectations and quality control**\
+  R. Bartels†, **R. J. A. Kuiper†**, B. van Es, et al.\
+  † Co-first authors. Both contributed equally.\
+  *Heliyon*, 13(1), e45837, 2027. [DOI](https://doi.org/10.1016/j.heliyon.2026.e45837)
+
 ### 2026
 
 - **BYOD: Build Your Own DLM - Efficient Autoregressive-to-Diffusion Language Model Conversion**. **Kuiper RJA**, Bagheri RA. *arXiv:2610.41574*, 2026. [arXiv](https://arxiv.org/html/2610.41574v1) · [Code](https://github.com/RuurdKuiper/BYOD) **(Preprint)**
@@ -9,7 +16,6 @@ For citation metrics and additional records, see my [Google Scholar profile](htt
 - **Progression of bone and joint space deformity in patients with mild knee osteoarthritis: Data from the IMI-APPROACH cohort**. Nguyen HC, Bax E, Custers RJH, van Egmond N, **Kuiper RJA**, et al. *Osteoarthritis and Cartilage Open*, 8(2), 100762, 2026. [DOI](https://doi.org/10.1016/j.ocarto.2026.100762)
 - **Development and validation of AI-assisted generation of anesthesiology preoperative consultation summaries**. **Kuiper RJA**, Wolters EJ, de Vries S, Erler NS, van Smeden M, Kant IMJ, Marsman MM. Zenodo, 2026. [Zenodo](https://zenodo.org/records/22208035) **(Preprint)**
 - **Validation of Large Language Models in Healthcare: a Scoping Review**. **Kuiper RJA**\*, de Hond AAH\*, Spiero I, Chen Y-W, Idema DL, Damen JAA, van Smeden M, Moons KGM, Leeuwenberg AM. Zenodo, 2026. \*Shared first authors. [Zenodo](https://zenodo.org/records/22229226) **(Preprint)**
-- **Large Language Models in Healthcare: on Realistic Expectations and Quality Control**. **Kuiper RJA**\*, Bartels R\*, et al. *Heliyon*, 2026. \*Shared first authors. **(Submitted)**
 
 ### 2025
 
