@@ -28,7 +28,10 @@ I am an Assistant Professor in AI and NLP for Healthcare at UMC Utrecht. My work
 ## News
 
 <div class="news-list">
-<article class="news-card">
+<article class="news-card news-card--with-image">
+<a class="news-card__media" href="{{ '/images/news/heliyon.png' | relative_url }}" aria-haspopup="dialog">
+  <img src="{{ '/images/news/heliyon.png' | relative_url }}" alt="Title, authors and highlights of our Heliyon paper on realistic expectations and quality control for LLMs in healthcare" width="96" height="96" loading="lazy">
+</a>
 <div class="news-card__body" markdown="1">
 
 <h3>LLMs in healthcare: realistic expectations and quality control</h3>
